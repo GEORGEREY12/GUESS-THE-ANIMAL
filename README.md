@@ -1,22 +1,22 @@
 
 ### DEMO VIDEOS
 
-Albert, George Rey
+● Albert, George Rey
  
  **LINK:**
 
-Dela Paz, Tyrone
+● Dela Paz, Tyrone
  
  **LINK:**
 
-Cariaso, Bernard Emmanuel
+● Cariaso, Bernard Emmanuel
  
  **LINK:**
 
-Ochava, Paulo
+● Ochava, Paulo
  
  **LINK:**
 
-Yu, Lebron Rheigh
+● Yu, Lebron Rheigh
  
  **LINK:**
