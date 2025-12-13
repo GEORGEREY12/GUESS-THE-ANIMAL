@@ -1,4 +1,4 @@
-# Simple Web Game 🎮
+# GUESS-THE-ANIMAL 🎮
 
 -----
 
